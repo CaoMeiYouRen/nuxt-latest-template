@@ -2,6 +2,7 @@
     "name": "nuxt-latest-template",
     "private": true,
     "type": "module",
+    "packageManager": "pnpm@11.28.5",
     "scripts": {
         "build": "nuxt build",
         "dev": "nuxt dev -o",
