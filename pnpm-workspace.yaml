@@ -36,4 +36,4 @@ allowBuilds:
   unrs-resolver: true
 strictPeerDependencies: false
 minimumReleaseAgeExclude:
-  - eslint-config-cmyr@3.0.0-beta.1
+  - eslint-config-cmyr@3.0.0-beta.2
