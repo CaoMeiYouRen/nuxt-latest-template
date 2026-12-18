@@ -30,6 +30,7 @@ overrides:
   brace-expansion@2: ^2.1.6
   source-map-js: ^1.2.2
   seroval: ^1.6.11
+  semver@6: ^6.3.2
 allowBuilds:
   "@parcel/watcher": true
   esbuild: true
