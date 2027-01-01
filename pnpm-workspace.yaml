@@ -20,8 +20,8 @@ overrides:
   devalue: ^5.8.1
   serialize-javascript: ^7.0.3
   minimatch@3: ^3.1.4
-  minimatch@9: ^11.0.8
-  minimatch@10: ^11.0.8
+  minimatch@9: ^11.0.25
+  minimatch@10: ^11.0.25
   immutable: ^5.1.8
   svgo: ^4.0.2
   postcss: ^8.5.18
@@ -32,6 +32,7 @@ overrides:
   seroval: ^1.6.11
   semver@6: ^6.3.2
   ws: ^8.23.4
+  minimatch: ^11.0.25
 allowBuilds:
   "@parcel/watcher": true
   esbuild: true
